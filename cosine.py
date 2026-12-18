@@ -1,20 +1,5 @@
 #Calculate cosine similarity without using an AI framework
-#Interviewer: Given a user query embedding and multiple document embeddings, identify the most relevant document.
-
-#query = [1, 2, 3]
 import math
-
-"""documents = {
-    "doc1": [1, 2, 3],
-    "doc2": [2, 1, 0],
-    "doc3": [3, 2, 1]
-}"""
-
-#Expected Output
-
-"""doc1: 1.0000
-doc3: 0.7143
-doc2: 0.4781"""
 
 """cosine formual = A*B / ||A|| ||B||"""
 
