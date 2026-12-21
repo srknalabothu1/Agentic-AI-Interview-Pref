@@ -10,7 +10,7 @@ async def figma_mcp():
     return "Figma mcp"
 
 async def git_mcp():
-    await asyncio.sleep(3)
+    await asyncio.sleep(4)
     return "Git mcp"
 
 async def main():
