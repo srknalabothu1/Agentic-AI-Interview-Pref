@@ -46,3 +46,14 @@ async def invoke_agent(request: AgentRequest, http_request: Request):
             status_code=504,
             detail="Agent execution timed out"
         )
+
+#     What the interviewer may evaluate
+# - API design.
+# - Input validation.
+# - Asynchronous execution.
+# - Error handling.
+# - Timeout strategy.
+# - Structured responses.
+# - Separation of responsibilities.
+# - Production readiness.
+# For production, I would additionally implement authentication, model and tool timeouts, rate limits, observability and cancellation handling.

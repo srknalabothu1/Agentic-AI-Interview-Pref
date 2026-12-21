@@ -68,7 +68,7 @@ Evidence: {context}
 
         return {"answer": response.content}
 
-    def fallback(_state: AgentState):
+    def fallback(state: AgentState):
         return {"answer": "Insufficient information available."}
 
     graph = StateGraph(AgentState)
@@ -91,4 +91,24 @@ Evidence: {context}
     graph.add_edge("generate", END)
     graph.add_edge("fallback", END)
 
-    return graph.compile()
+    agent= graph.compile()
+
+    question = "Why is machine M101 overheating?"
+    result = agent.invoke({
+    "question": question,
+    "search_query": question,
+    "documents": [],
+    "score": 0.0,
+    "retries": 0,
+    "answer": ""
+   })
+
+    print(result["answer"])
+
+#     - Why are you using LangGraph?
+# - Who decides the next node?
+# - How do you prevent infinite loops?
+# - How would you implement checkpointing?
+# - Where would you introduce reranking?
+# - How would you validate answer faithfulness?
+# - How would you reduce token consumption?
